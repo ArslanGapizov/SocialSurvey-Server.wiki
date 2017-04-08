@@ -83,4 +83,53 @@ Method for signing in
   
 * **Error Response:**
   
-    None
+  None
+
+**Account information**
+---
+Get information about current user
+* **URL**
+    
+  /api/account
+    
+* **Method**
+    
+  `GET`
+    
+* **Headers**
+    
+  `Authorization: Bearer token`<br/>
+  `Content-Type: application/json`
+    
+* **URL Params**
+      
+  None
+    
+* **Data Params**
+        
+  None
+    
+* **Success Response:**
+      
+  * **Code:** 200<br/>
+    **Content:** 
+```javascript
+{
+"link": "url/api/account",
+  "method": GET,
+  "message": "message",
+  "response": {
+    "userId": 2,
+    "login": "userLogin",
+    "firstName": "MyFirstName",
+    "lastName": "MyLastName",
+    "middleName": "MyMiddleName",
+    "role": "Interviewer",
+    "isDeleted": false
+  }
+}
+```
+      
+* **Error Response:**
+      
+  None
