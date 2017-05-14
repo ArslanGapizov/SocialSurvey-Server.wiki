@@ -356,7 +356,7 @@ Get full survey by id. Question type can be select/multiselect/text
 
 **Create new survey**
 ---
-Method for creating new survey. Question type can be select/multiselect/text(DOESN)
+Method for creating new survey. Question type can be select / multiselect / text(does not work yet)
 * **URL**
     
   /api/surveys
@@ -376,7 +376,7 @@ Method for creating new survey. Question type can be select/multiselect/text(DOE
     
 * **Data Params**
         
-  ```javascript
+```javascript
 {
     "name": "Test adding survey",
     "comment": "Some comments",
