@@ -353,3 +353,83 @@ Get full survey by id. Question type can be select/multiselect/text
 * **Error Response:**
       
   None
+
+**Create new survey**
+---
+Method for creating new survey. Question type can be select/multiselect/text(DOESN)
+* **URL**
+    
+  /api/surveys
+    
+* **Method**
+    
+  `POST`
+    
+* **Headers**
+    
+  `Authorization: Bearer token`<br/>
+  `Content-Type: application/json`
+    
+* **URL Params**
+      
+  None
+    
+* **Data Params**
+        
+  ```javascript
+{
+    "name": "Test adding survey",
+    "comment": "Some comments",
+    "questions": [
+      {
+        "questionType": "Select",
+        "text": "Does it work?",
+        "order": 1,
+        "isDeleted": false,
+        "options": [
+          {
+            "text": "Yes",
+            "order": 1
+          },
+          {
+            "text": "No",
+            "order": 2
+          },
+          {
+            "text": "Will see",
+            "order": 3
+          }
+        ]
+      },
+      {
+        "questionType": "MultiSelect",
+        "text": "Test question for multiselect. Select some options",
+        "order": 2,
+        "options": [
+          {
+            "text": "First option",
+            "order": 1
+          },
+          {
+            "text": "Second option",
+            "order": 2
+          },
+          {
+            "text": "One more",
+            "order": 3
+          }
+        ]
+      }
+    ]
+  }
+```
+    
+* **Success Response:**
+      
+  * **Code:** 200<br/>
+    **Content:** 
+   `Successful created, ID: 4`
+      
+* **Error Response:**
+      
+  None
