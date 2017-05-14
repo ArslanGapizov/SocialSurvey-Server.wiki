@@ -133,3 +133,223 @@ Get information about current user
 * **Error Response:**
       
   None
+
+**Get all surveys**
+---
+Get collection of all surveys
+* **URL**
+    
+  /api/surveys
+    
+* **Method**
+    
+  `GET`
+    
+* **Headers**
+    
+  `Authorization: Bearer token`<br/>
+  `Content-Type: application/json`
+    
+* **URL Params**
+      
+  None
+    
+* **Data Params**
+        
+  None
+    
+* **Success Response:**
+      
+  * **Code:** 200<br/>
+    **Content:** 
+```javascript
+{
+  "link": "http://socialsurvey.azurewebsites.net/api/surveys",
+  "method": GET,
+  "message": "This method is under development",
+  "response": [
+    {
+      "surveyId": 1,
+      "name": "Is your cat a human?",
+      "comment": "just for testing",
+      "isDeleted": false,
+      "userId": 1
+    },
+    {
+      "surveyId": 2,
+      "name": "Is your dog a human?",
+      "comment": "just for testing",
+      "isDeleted": false,
+      "userId": 1
+    },
+    {
+      "surveyId": 3,
+      "name": "Is your frog a human?",
+      "comment": "just for testing",
+      "isDeleted": false,
+      "userId": 1
+    }
+  ]
+}
+```
+      
+* **Error Response:**
+      
+  None
+
+**Get survey by id**
+---
+Get full survey by id. Question type can be select/multiselect/text
+* **URL**
+    
+  /api/surveys/{id}
+    
+* **Method**
+    
+  `GET`
+    
+* **Headers**
+    
+  `Authorization: Bearer token`<br/>
+  `Content-Type: application/json`
+    
+* **URL Params**
+      
+  None
+    
+* **Data Params**
+        
+  None
+    
+* **Success Response:**
+      
+  * **Code:** 200<br/>
+    **Content:** 
+```javascript
+{
+  "link": "http://socialsurvey.azurewebsites.net/api/surveys/2",
+  "method": "GET",
+  "message": "This is for example",
+  "response": {
+    "surveyId": 2,
+    "name": "Is your dog a human?",
+    "comment": "just for testing",
+    "isDeleted": false,
+    "userId": 1,
+    "questions": [
+      {
+        "questionId": 5,
+        "questionType": "Select",
+        "text": "Does your dog ever talk to you?",
+        "order": 1,
+        "isDeleted": false,
+        "options": [
+          {
+            "optionId": 13,
+            "text": "No..mayby",
+            "order": 1,
+            "isDeleted": false
+          },
+          {
+            "optionId": 14,
+            "text": "Yes",
+            "order": 2,
+            "isDeleted": false
+          },
+          {
+            "optionId": 15,
+            "text": "Dogs can`t talk, stupid",
+            "order": 3,
+            "isDeleted": false
+          }
+        ]
+      },
+      {
+        "questionId": 6,
+        "questionType": "Select",
+        "text": "Does your dog have strange markings?",
+        "order": 2,
+        "isDeleted": false,
+        "options": [
+          {
+            "optionId": 16,
+            "text": "Spectacle marks",
+            "order": 1,
+            "isDeleted": false
+          },
+          {
+            "optionId": 17,
+            "text": "Maybe",
+            "order": 2,
+            "isDeleted": false
+          },
+          {
+            "optionId": 18,
+            "text": "No",
+            "order": 3,
+            "isDeleted": false
+          }
+        ]
+      },
+      {
+        "questionId": 7,
+        "questionType": "Select",
+        "text": "Is he/she a tabby?",
+        "order": 3,
+        "isDeleted": false,
+        "options": [
+          {
+            "optionId": 19,
+            "text": "Yes",
+            "order": 1,
+            "isDeleted": false
+          },
+          {
+            "optionId": 20,
+            "text": "Yes",
+            "order": 2,
+            "isDeleted": false
+          },
+          {
+            "optionId": 21,
+            "text": "No",
+            "order": 3,
+            "isDeleted": false
+          }
+        ]
+      },
+      {
+        "questionId": 8,
+        "questionType": "Select",
+        "text": "Where did you get your dog?",
+        "order": 4,
+        "isDeleted": false,
+        "options": [
+          {
+            "optionId": 22,
+            "text": "Stray",
+            "order": 1,
+            "isDeleted": false
+          },
+          {
+            "optionId": 23,
+            "text": "Shelter",
+            "order": 2,
+            "isDeleted": false
+          },
+          {
+            "optionId": 24,
+            "text": "Breed",
+            "order": 3,
+            "isDeleted": false
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+      
+* **Error Response:**
+      
+  None
