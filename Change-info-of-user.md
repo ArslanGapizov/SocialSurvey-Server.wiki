@@ -3,7 +3,7 @@
 You should send new info of a user
 * **URL**
     
-  /api/user/id
+  /api/user/{id}
     
 * **Method**
     
