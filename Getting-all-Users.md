@@ -1,6 +1,6 @@
 **Get all users**
 ---
-Get collection of all surveys
+Get collection of all users
 * **URL**
     
   /api/users
