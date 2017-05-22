@@ -1,6 +1,6 @@
 **Delete user by Id**
 ---
-
+Marks user IsDeleted is true
 * **URL**
     
   /api/users/{id}/soft
@@ -35,7 +35,7 @@
 
 **Restore user by Id**
 ---
-
+Marks user IsDeleted is false
 * **URL**
     
   /api/users/{id}/restore
